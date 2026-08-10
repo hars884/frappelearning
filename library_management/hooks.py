@@ -4,6 +4,12 @@ app_publisher = "mohana"
 app_description = "sample library managment"
 app_email = "harshini8564@gmail.com"
 app_license = "mit"
+app_include_js = "custom_desk.bundle.js"
+doc_events = {
+    "User": {
+        "validate": "library_management.api.custom_logic"
+    }
+}
 
 # Apps
 # ------------------
